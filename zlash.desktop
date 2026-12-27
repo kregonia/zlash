@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=zlash
+Comment=Lightweight two-process Mihomo client (zlashd tray daemon + zlash-ui)
+Exec=zlashd
+Icon=network-workgroup-symbolic
+Categories=Network;Utility;
+Terminal=false
+StartupNotify=false

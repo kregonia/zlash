@@ -1,0 +1,13 @@
+.{
+    .name = .zlash,
+    .version = "0.1.0",
+    .fingerprint = 0xade25806145b179,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "csrc",
+        "src",
+    },
+}
